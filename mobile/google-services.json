@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "152473893579",
+    "project_id": "fcm-test-bfdfc",
+    "storage_bucket": "fcm-test-bfdfc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:152473893579:android:5bc7ca6a305f36f24e394e",
+        "android_client_info": {
+          "package_name": "com.nlokantha.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSA63iep9kcgY7ny1gymuzvm-Ri-dkHD4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
